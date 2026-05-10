@@ -1,0 +1,5 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "divooline-app"
+compatibility_date = "2024-05-10"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = ".vercel/output"
